@@ -2,6 +2,7 @@
 """
 fix_ingredients.py - 修正食譜材料表（精簡版）
 
+使用時機: 食譜材料表出現異常時，砍掉重新建立新的食材關聯表
 使用方式:
   1. 取得 Notion Integration Token（https://www.notion.so/my-integrations）
   2. 確認 Token 有存取「The Organized Kitchen」頁面的權限
