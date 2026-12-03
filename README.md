@@ -1,5 +1,13 @@
 # 🍳 Organized Kitchen
 
+## 為什麼做這個專案
+
+外食族養成煮飯的習慣非常困難，難在無法持之以恆，常常一時興起為了煮某道菜，買了食材，煮完當餐後卻不知道剩下的食材該煮什麼菜。
+如果有個AI助手可以最大化我買的食材 X 我會煮的飯 就好了！！比起沒有組織又充滿混亂的大雄餐廳，Organized Kitchen 不僅舒爽又充滿成就感！
+這個專案目的就是協助你每週規劃菜單、生成採買清單、追蹤伙食費。所有資料存於 Notion（The Organized Kitchen）。
+
+## 簡介
+
 用 Claude Code + Notion MCP 打造的智慧廚房助手：每週自動選菜、算採買差額、追蹤伙食費。
 所有資料存在 Notion，Claude 透過 Notion MCP 讀寫。
 
@@ -133,6 +141,8 @@ sequenceDiagram
 > MCP 用的 `collection://` ID 和 Notion REST API 用的頁面 ID **不一樣**。
 
 ## 執行 fix_ingredients.py
+
+使用時機：食譜材料表出現異常時，砍掉重新建立新的食材關聯表。
 
 ```bash
 pip install requests
